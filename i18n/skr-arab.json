@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"edituser": "ورتݨ آلے وچ ترمیم کرو",
+	"edituser-extensionname": "ایڈٹ یوزر",
+	"edituser-desc": "خصوصی حق آلے ورتݨ آلیاں کوں ٻئے ورتݨ آلیاں دیاں ترجیحات سدھارݨ دی اجازت ݙیندے",
+	"edituser-username": "ورتݨ آلا ناں:",
+	"edituser-dosearch": "ڳولو",
+	"edituser-nouser": "ورتݨ آلا \"$1\" موجود کائنی۔",
+	"edituser-exempt": "ورتݨ آلے \"$1\" کوں سدھاریا کائنی ونڄ سڳدا۔",
+	"right-edituser": "ٻئے ورتن آلیاں دیاں ترجیحاں ترمیم کرو",
+	"right-edituser-exempt": "ٻئے ورتن آلیاں کوں اپݨیاں ترجیحاں ترمیم کرݨ توں روکو",
+	"action-edituser": "ٻئے ورتن آلیاں دیاں ترجیحاں سودھو",
+	"action-edituser-exempt": "ایں ورتن آلے دیاں ترجیحاں سودھو"
+}
